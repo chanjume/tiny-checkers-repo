@@ -1,7 +1,11 @@
 # Tiny Checkers Engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/chanjume/tiny-checkers-repo/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/chanjume/tiny-checkers-repo/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A checkers (English draughts, OpenSpiel dialect) engine in under 4 KB of
-Python, for the make.fun bounty `tiny-checkers-01-run-20261201`.
+Python, for the [make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201) bounty `tiny-checkers-01-run-20261201`.
 
 `main.py` is the whole engine: alpha-beta search with iterative deepening
 to a fixed 15,000-node budget per move (never a wall clock, so replays
